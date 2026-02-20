@@ -29,4 +29,5 @@ Install the following dependencies for the backend:
   -Matplotlib  
 
 # Contributor
- - Nash Dabre(https://github.com/nashdabre)
+ - Ayush Singh
+   
